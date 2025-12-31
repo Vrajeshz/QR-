@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #0f172a;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  background: #1e293b;
+  /* 1. INCREASED WIDTH */
+  width: 500px;        /* Responsive on mobile */
+  max-width: 600px;      /* Much wider than before (was 400px) */
+  
+  /* 2. INCREASED PADDING */
+  padding: 50px;         /* More internal space */
+  
+  border-radius: 24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 24px;             /* More space between input and button */
+}
+
+h1 {
+  margin: 0;
+  /* 3. BIGGER TEXT */
+  font-size: 1.3rem;     
+  font-weight: 800;
+}
+
+.app input {
+  width: 100%;
+  /* 4. TALLER INPUTS */
+  padding: 18px 20px;    
+  font-size: 1.1rem;     
+  
+  background-color: #020617;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  color: white;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.app input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.2);
+}
+
+.app button {
+  width: 100%;
+  /* 5. BIGGER BUTTON */
+  padding: 18px;
+  font-size: 1.1rem;
+  
+  font-weight: 700;
+  background-color: #38bdf8;
+  color: #020617;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.app button:hover {
+  background-color: #7dd3fc;
+  transform: translateY(-2px);
+}
+
+.qr-box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  display: inline-block;
+  margin-top: 20px;
+}
